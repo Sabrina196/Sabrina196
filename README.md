@@ -6,8 +6,6 @@
 
 **Software Developer | C# / .NET**
 
-![Banner Software Developer](./assets/banner.png)
-
 Desarrolladora de Software con experiencia en el desarrollo y mantenimiento de aplicaciones empresariales, APIs REST e integración de sistemas.
 
 ## 💻 Experiencia y tecnologías
